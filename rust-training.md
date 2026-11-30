@@ -1,4 +1,4 @@
-# Training & Mentoring: Rust Programming Language 
+# Corporate Training & Mentoring in Rust
 
 Module | Module Name  |  Duration
 -------| -------------| -------------
