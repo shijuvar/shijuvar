@@ -15,7 +15,7 @@ Module | Module Name  |  Duration
 11  | Asynchronous Programming: Async, Await, Futures, and Streams  | 16 Hour
 12  | Advanced Features  | 8 Hour
 
-### Shiju Varghese
+## Shiju Varghese
 --------------------------------------------------------
 
 <a href="(https://medium.com/@shijuvar"><img src="https://github.com/shijuvar/shijuvar/blob/master/img/shiju.png" align="left" height="20%" width="20%"></a> 
