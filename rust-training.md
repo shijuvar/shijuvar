@@ -1,3 +1,5 @@
+<a href=""><img src="https://github.com/shijuvar/shijuvar/blob/master/img/rust_banner.jpeg" align="left" width="100%" height="250"></a> 
+<br>
 # Corporate Training & Mentoring in Rust
 
 Module | Module Name  |  Duration
