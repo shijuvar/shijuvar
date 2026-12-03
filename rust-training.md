@@ -4,7 +4,7 @@
 
 Module | Module Name  |  Duration
 -------| -------------| -------------
-1  | Rust Core Fundamentals: Introduction, Cargo, Variable Declaration, Data Types: Scalar and Complex Type, Control Flow, Functions   | 8 Hour
+1  | Rust Core Fundamentals: Introduction, Cargo, Variable Declaration, Data Types: Scalar and Complex Type, Control Flow, Functions   | 6 Hour
 2  | Memory management with Ownership and Borrowing  | 6 Hour
 3  | Structuring Data with Struct and Enum   | 6 Hour
 4  | Modularizing Code: Packages, Crates, and Modules  | 4 Hour
